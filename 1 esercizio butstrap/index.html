@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selfwork Bootstrap Grid System</title>
+    <!-- Bootstrap CDN -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+        <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <!-- Navbar -->
+<nav class="navbar">
+    <div class="container">
+
+        <div class="logo">
+            CinemaPlay
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#film">Film</a></li>
+            <li><a href="#lavoraconnoi">Lavora con noi</a></li>
+            <li><a href="#contatti">Contatti</a></li>
+        </ul>
+
+    </div>
+</nav>
+
+
+    <!-- Hero Section -->
+    <header class="hero-section" id="home">
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <h1>Benvenuto nel mio CinemaPlay</h1>
+            <p>Scopri film, recensioni e curiosità</p>
+        </div>
+    </header>
+
+
+    <!-- Sezione Film -->
+<section class="film-section container py-5" id="film">
+        <div class="row">
+
+            <!-- Film 1 -->
+            <div class="col-md-4 mb-4">                    
+                <div class="film-card">
+                    <a href="https://www.rottentomatoes.com" target="_blank">
+                    <img src="img/card-azione.jpg" alt="Film Azione">
+                    </a>
+                    <h3>Film Azione</h3>
+                    <p>
+                        Un film ricco di adrenalina, inseguimenti e colpi di scena.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Film 2 -->
+            <div class="col-md-4 mb-4">
+                <div class="film-card">
+                    <a href="https://www.rottentomatoes.com" target="_blank">
+                    <img src="img/card-horror.jpg" alt="Film Horror">
+                    </a>
+                    <h3>Film Horror</h3>
+                    <p>
+                        Suspense, mistero e atmosfere inquietanti per gli amanti del brivido.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Film 3 -->
+            <div class="col-md-4 mb-4">
+                <div class="film-card">
+                    <a href="https://www.rottentomatoes.com" target="_blank">
+                    <img src="img/card-fantascenza.jpg" alt="Film Fantascienza">
+                    </a>
+                    <h3>Film Fantascienza</h3>
+                    <p>
+                        Mondi futuristici, tecnologia e avventure nello spazio.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Form -->
+<section class="contact-section py-5" id="lavoraconnoi">
+            <div class="container">
+
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+
+                    <h2 class="text-center mb-4">Lavora con Noi</h2>
+
+                    <form>
+
+                        <div class="mb-3">
+                            <label>Email</label>
+                            <input type="email" class="form-control" placeholder="Inserisci email">
+                        </div>
+
+                        <div class="mb-3">
+                            <label>Password</label>
+                            <input type="password" class="form-control" placeholder="Inserisci password">
+                        </div>
+
+                        <div class="text-center">
+                            <button
+                                type="button"
+                                class="btn-send"
+                                data-bs-toggle="modal"
+                                data-bs-target="#thanksModal">
+                                Invia
+                            </button>
+                        </div>
+
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Modal -->
+    <div class="modal fade" id="thanksModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Messaggio</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body text-center">
+                    <p>Grazie per averci contattato</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+<footer class="footer-custom py-4" id="contatti">
+    <div class="container">
+
+        <div class="row text-center text-md-start align-items-center">
+
+            <!-- Proprietario -->
+            <div class="col-md-4 mb-3 mb-md-0">
+                <h5>CinemaPlay</h5>
+                <p class="mb-1">Blog dedicato al mondo del cinema</p>
+                <p class="mb-0">Proprietario: Chiera Danilo</p>
+            </div>
+
+            <!-- P.IVA -->
+            <div class="col-md-4 mb-3 mb-md-0 text-center">
+                <p class="mb-0">P.IVA: 12345678900</p>
+            </div>
+
+            <!-- Social -->
+            <div class="col-md-4 text-center text-md-end">
+
+                <p class="mb-2">Seguici sui social</p>
+
+                <a href="https://www.facebook.com/rottentomatoes" class="social-link"><i class="bi bi-facebook"></i></a>
+                <a href="https://www.instagram.com/rottentomatoes/" class="social-link"><i class="bi bi-instagram"></i></a>
+                <a href="https://www.youtube.com/user/rottentomatoes" class="social-link"><i class="bi bi-youtube"></i></a>
+            </div>
+
+        </div>
+
+    </div>
+</footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

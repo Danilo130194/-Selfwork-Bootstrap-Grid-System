@@ -1,0 +1,253 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #111;
+    padding: 15px 30px;
+}
+
+/* layout della navbar */
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin-bottom: 0;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #ccc;
+}
+
+/* Responsive Navbar */
+@media (max-width: 768px) {
+
+    .navbar .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        padding-left: 0;
+    }
+}
+
+/* Hero Section */
+.hero-section {
+    height: 100vh;
+    background-image: url('img/cover.png');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.779);
+}
+
+.hero-content {
+    position: relative;
+    color: white;
+    z-index: 2;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 22px;
+}
+
+/* Film Section */
+.film-section {
+    padding-top: 80px;
+}
+
+.film-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    height: 100%;
+}
+
+.film-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.film-card h3 {
+    margin-bottom: 10px;
+}
+
+/* Form */
+.contact-section {
+    background-color: white;
+}
+
+.contact-section h2 {
+    margin-bottom: 30px;
+}
+
+.btn-send {
+    background-color: #111;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-send:hover {
+    background-color: #333;
+}
+
+/* Footer */
+.footer-custom {
+    background-color: #111;
+    color: white;
+}
+
+.footer-custom h5 {
+    margin-bottom: 10px;
+}
+
+.footer-custom p {
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.social-link {
+    color: white;
+    text-decoration: none;
+    margin-left: 10px;
+    transition: 0.3s;
+}
+
+.social-link:hover {
+    color: #ccc;
+}
+/* Grandi Desktop */
+@media (min-width: 1200px) {
+
+    .hero-content h1 {
+        font-size: 68px;
+    }
+
+    .hero-content p {
+        font-size: 24px;
+    }
+
+    .film-section {
+        max-width: 1400px;
+        margin: auto;
+    }
+}
+
+/* Desktop */
+@media (min-width: 992px) {
+
+    .navbar {
+        padding: 20px 40px;
+    }
+
+    .hero-content h1 {
+        font-size: 60px;
+    }
+
+    .hero-content p {
+        font-size: 22px;
+    }
+
+    .film-section {
+        padding: 80px 50px;
+    }
+
+    .film-card img {
+        height: 280px;
+    }
+}
+
+
+
+/* Tablet */
+@media (min-width: 768px) {
+
+    .logo {
+        font-size: 26px;
+    }
+
+    .hero-section {
+        min-height: 90vh;
+    }
+
+    .hero-content h1 {
+        font-size: 48px;
+    }
+
+    .hero-content p {
+        font-size: 20px;
+    }
+
+    .film-section {
+        padding: 70px 30px;
+    }
+
+    .film-card img {
+        height: 250px;
+    }
+
+    .contact-section {
+        padding: 70px 40px;
+    }
+
+    .btn-send {
+        width: auto;
+        padding: 12px 30px;
+    }
+}
